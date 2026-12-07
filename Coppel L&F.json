@@ -371,5 +371,24 @@
     }
   ],
   "custom_sound_enable": true,
-  "custom_sound": []
+  "custom_sound": [
+    {
+      "item": "sound_dx8000",
+      "value": "",
+      "url_approve": "https://github.com/Ceron0503/Copper-L-F/raw/refs/heads/main/Coppel%20Sound.wav",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_ex6000",
+      "value": "",
+      "url_approve": "https://github.com/Ceron0503/Copper-L-F/raw/refs/heads/main/Coppel%20Sound.wav",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    }
+  ]
 }
